@@ -1,0 +1,2 @@
+# servidor-skt
+BE MVINDOS AO SERVIDOR DOS SKT!
